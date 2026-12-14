@@ -41,7 +41,7 @@
     "libxmljs2": "^0.37.0",
     "lodash": "^4.17.19",
     "mongodb": "^4.2.2",
-    "mssql": "^11.0.2",
+    "mssql": "^12.8.4",
     "mustache": "^4.2.0",
     "mysql": "^2.18.1",
     "node-fetch": "^2.6.0",
